@@ -29,9 +29,13 @@ flowchart TD
   pilot --> source_scout
   split_covariance_scenario["R02 · split-covariance-scenario"]
   source_scout --> split_covariance_scenario
+  data_access_scout["R02 · data-access-scout"]
+  source_scout --> data_access_scout
+  split_covariance_scenario --> data_access_scout
   physical_input_audit["R02 · physical source audit"]
   source_scout --> physical_input_audit
   split_covariance_scenario --> physical_input_audit
+  data_access_scout --> physical_input_audit
   physical_input_audit --> R02
   physical_input_audit --> R03
   R02["R02 · R02"]

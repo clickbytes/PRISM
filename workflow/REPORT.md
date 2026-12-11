@@ -12,8 +12,8 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | Questions | 2 open or proposed, of 4 |
 | Decisions | 0 in force, 0 superseded |
 | Iterations | 2: 2 closed |
-| Sources | 3: 3 extract |
-| Open tasks | 1, of which 0 wait for a decision or for someone outside |
+| Sources | 7: 7 extract |
+| Open tasks | 2, of which 1 wait for a decision or for someone outside |
 | Changes, by the way each cut | 0 against, 0 for, 2 neutral |
 
 ## What has been overturned
@@ -37,7 +37,7 @@ None.
 
 ## What waits for a decision or for someone outside
 
-Nothing.
+- [T-0002](records/tasks/T-0002.md) · decide · needs author · Choose an authorized route for acquiring matched physical inputs
 
 ## Latest released changes
 
@@ -74,3 +74,43 @@ Table 1 reports $m_n-m_p=1.51(16)(23)$ MeV, its QCD component $2.52(17)(24)$ MeV
 This is an extract reading of the main result and relevant supplementary sections, not a full-text review of every method. The public paper gives marginal errors, but the inspected paper does not supply paired bootstrap values for the total, QCD and QED components. The marginal uncertainties therefore cannot be used as an observed covariance without verifying sample alignment and the systematic-model pairing. The arXiv page records a non-exclusive distribution license for the manuscript. That notice does not establish reuse rights for simulation data or any missing samples.
 
 [Source record](records/sources/S-0003.md)
+
+### S-0004 · Scale setting and the light baryon spectrum in N_f=2+1 QCD with Wilson fermions
+
+Reading level: extract. Accessed 2026-12-11.
+
+The article includes CLS ensemble E250, which is also used in the Agadjanov sigma-term study (S-0002). It reports a nucleon mass, a Wilson-flow scale, and a pion-nucleon sigma term. Appendix F describes a 500-element bootstrap, binned jackknife samples, and per-ensemble covariance matrices for hadron and quark-mass observables. The authors state that covariance elements can be reconstructed from their retained jackknife samples.
+
+This is an extract reading of the ensemble, result and covariance-method sections. The article does not link a sample-level output package or provide an aligned resampling key joining its E250 measurements to S-0002. Shared ensemble identity alone does not establish paired outputs across separate analyses. The inspected material does not supply the QCD/QED neutron-proton split or a joint mass-ratio covariance. Data-reuse terms for unpublished samples were not located.
+
+[Source record](records/sources/S-0004.md)
+
+### S-0005 · Octet baryon isovector charges from N_f=2+1 lattice QCD
+
+Reading level: extract. Accessed 2026-12-11.
+
+Sections V.3-V.4 combine the RQCD scalar charges with baryon mass splittings and the vector Ward identity. The analysis uses experimental baryon mass differences and a leading-order QED assumption for the charged sigma baryons; it then derives the light-quark mass difference and neutron-proton QCD/QED contributions. BMW results appear in comparison figures and tables.
+
+These derived quantities share experimental mass inputs and depend on the RQCD scalar-charge estimates and QED assumptions. BMW values are comparisons, not inputs to the derivation. The results are not an independent direct QCD+QED split measurement that can be added as an independent row alongside reused experimental inputs; group a BMW comparison with BMW only if that comparison value is itself reused. The inspected article provides no sample-level covariance package joining its charges to S-0002, the mass-ratio compilations, or the BMW split. The source's QCD/QED separation is scheme- and convention-dependent. No data-reuse terms for unpublished samples were located.
+
+[Source record](records/sources/S-0005.md)
+
+### S-0006 · Nucleon charges and sigma-terms in lattice QCD
+
+Reading level: extract. Accessed 2026-12-11.
+
+The abstract reports marginal light and strange nucleon sigma terms and an AIC-based systematic budget. Its Data Availability statement says the underlying data are not public because preparing, depositing and hosting them was not feasible within the project, and says they are available from the authors on reasonable request. The article is available under CC BY 4.0; this is the article license, not a blanket data-reuse license.
+
+This is an extract reading of the abstract and data statement. The study does not report the neutron-proton strong/electromagnetic split or the joint mass-ratio and calibration package needed for T-0001. No request has been sent to the authors.
+
+[Source record](records/sources/S-0006.md)
+
+### S-0007 · Japan Lattice Data Grid catalog of QCD ensembles and configurations
+
+Reading level: extract. Accessed 2026-12-11.
+
+The catalog lists several QCD ensembles, including PACS and PACS-CS configurations. The VO route is for ILDG/JLDG virtual-organization members. The JLDG HTTP page also lists public configuration URLs for several releases, including PACS and PACS-CS. Dataset-specific publication citations and collaboration acknowledgements are requested where appropriate.
+
+This is a repository-catalog extract, not a derived-observable archive. Gauge configurations do not by themselves provide fitted sigma terms, quark-mass ratios, QCD/QED split replicas or their cross-covariance. The applicable dataset-specific access and reuse terms would need review before a new analysis; public HTTP links do not establish that a dataset is suitable for T-0001.
+
+[Source record](records/sources/S-0007.md)
