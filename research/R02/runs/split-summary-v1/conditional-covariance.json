@@ -1,0 +1,213 @@
+{
+  "input": {
+    "source_id": "S-0003",
+    "citation": "Borsanyi et al., Science 347 (2015) 1452-1455, Table 1, DOI 10.1126/science.1257050, arXiv:1406.4088v2",
+    "observed_quantity": "neutron minus proton mass splitting",
+    "unit": "MeV",
+    "additive_relation": "T = QCD + QED at the source's stated linear order in alpha and delta_m",
+    "relation_ambiguity_order": "alpha * delta_m",
+    "quoted_error_resolution_MeV": 0.01,
+    "errors": {
+      "statistical": {
+        "total": 0.16,
+        "qcd": 0.17,
+        "qed": 0.07
+      },
+      "systematic": {
+        "total": 0.23,
+        "qcd": 0.24,
+        "qed": 0.14
+      }
+    }
+  },
+  "prediction_commit": "c7ac51bfdee837bb7955cf5224f8c1ef1527cf30",
+  "input_git_blobs": {
+    "research/R02/split_marginals.json": "e4c99e9d04db5a748e514632af4dc43ad51d8595",
+    "research/R02/split-covariance-prediction.md": "1322627a709a0d09d0d058a1874cab31b75eaa30",
+    "workflow/records/sources/S-0003.md": "74bff98984144fd0a0ba105815e6891be96a9d03"
+  },
+  "results": {
+    "statistical": {
+      "marginal_standard_errors_MeV": {
+        "total": 0.16,
+        "qcd": 0.17,
+        "qed": 0.07
+      },
+      "rounding_intervals_MeV": {
+        "total": [
+          0.155,
+          0.165
+        ],
+        "qcd": [
+          0.165,
+          0.17500000000000002
+        ],
+        "qed": [
+          0.065,
+          0.07500000000000001
+        ]
+      },
+      "conditional_covariance_MeV2": -0.004100000000000003,
+      "conditional_correlation": -0.3445378151260506,
+      "rounding_covariance_interval_MeV2": [
+        -0.006112500000000003,
+        -0.0021125000000000002
+      ],
+      "rounding_correlation_interval": [
+        -0.47582417582417597,
+        -0.196969696969697
+      ],
+      "rounding_corners": [
+        {
+          "total_error_MeV": 0.155,
+          "qcd_error_MeV": 0.165,
+          "qed_error_MeV": 0.065,
+          "covariance_MeV2": -0.003712500000000001,
+          "correlation": -0.34615384615384626
+        },
+        {
+          "total_error_MeV": 0.155,
+          "qcd_error_MeV": 0.165,
+          "qed_error_MeV": 0.07500000000000001,
+          "covariance_MeV2": -0.0044125000000000015,
+          "correlation": -0.35656565656565664
+        },
+        {
+          "total_error_MeV": 0.155,
+          "qcd_error_MeV": 0.17500000000000002,
+          "qed_error_MeV": 0.065,
+          "covariance_MeV2": -0.005412500000000002,
+          "correlation": -0.47582417582417597
+        },
+        {
+          "total_error_MeV": 0.155,
+          "qcd_error_MeV": 0.17500000000000002,
+          "qed_error_MeV": 0.07500000000000001,
+          "covariance_MeV2": -0.006112500000000003,
+          "correlation": -0.46571428571428586
+        },
+        {
+          "total_error_MeV": 0.165,
+          "qcd_error_MeV": 0.165,
+          "qed_error_MeV": 0.065,
+          "covariance_MeV2": -0.0021125000000000002,
+          "correlation": -0.196969696969697
+        },
+        {
+          "total_error_MeV": 0.165,
+          "qcd_error_MeV": 0.165,
+          "qed_error_MeV": 0.07500000000000001,
+          "covariance_MeV2": -0.0028125000000000008,
+          "correlation": -0.2272727272727273
+        },
+        {
+          "total_error_MeV": 0.165,
+          "qcd_error_MeV": 0.17500000000000002,
+          "qed_error_MeV": 0.065,
+          "covariance_MeV2": -0.003812500000000002,
+          "correlation": -0.3351648351648353
+        },
+        {
+          "total_error_MeV": 0.165,
+          "qcd_error_MeV": 0.17500000000000002,
+          "qed_error_MeV": 0.07500000000000001,
+          "covariance_MeV2": -0.004512500000000003,
+          "correlation": -0.34380952380952395
+        }
+      ]
+    },
+    "systematic": {
+      "marginal_standard_errors_MeV": {
+        "total": 0.23,
+        "qcd": 0.24,
+        "qed": 0.14
+      },
+      "rounding_intervals_MeV": {
+        "total": [
+          0.225,
+          0.23500000000000001
+        ],
+        "qcd": [
+          0.235,
+          0.245
+        ],
+        "qed": [
+          0.135,
+          0.14500000000000002
+        ]
+      },
+      "conditional_covariance_MeV2": -0.01215,
+      "conditional_correlation": -0.3616071428571428,
+      "rounding_covariance_interval_MeV2": [
+        -0.015212499999999999,
+        -0.009112499999999994
+      ],
+      "rounding_correlation_interval": [
+        -0.42821956368754394,
+        -0.2872340425531913
+      ],
+      "rounding_corners": [
+        {
+          "total_error_MeV": 0.225,
+          "qcd_error_MeV": 0.235,
+          "qed_error_MeV": 0.135,
+          "covariance_MeV2": -0.011412499999999997,
+          "correlation": -0.3597320724980298
+        },
+        {
+          "total_error_MeV": 0.225,
+          "qcd_error_MeV": 0.235,
+          "qed_error_MeV": 0.14500000000000002,
+          "covariance_MeV2": -0.0128125,
+          "correlation": -0.37600880410858395
+        },
+        {
+          "total_error_MeV": 0.225,
+          "qcd_error_MeV": 0.245,
+          "qed_error_MeV": 0.135,
+          "covariance_MeV2": -0.013812499999999997,
+          "correlation": -0.41761148904006035
+        },
+        {
+          "total_error_MeV": 0.225,
+          "qcd_error_MeV": 0.245,
+          "qed_error_MeV": 0.14500000000000002,
+          "covariance_MeV2": -0.015212499999999999,
+          "correlation": -0.42821956368754394
+        },
+        {
+          "total_error_MeV": 0.23500000000000001,
+          "qcd_error_MeV": 0.235,
+          "qed_error_MeV": 0.135,
+          "covariance_MeV2": -0.009112499999999994,
+          "correlation": -0.2872340425531913
+        },
+        {
+          "total_error_MeV": 0.23500000000000001,
+          "qcd_error_MeV": 0.235,
+          "qed_error_MeV": 0.14500000000000002,
+          "covariance_MeV2": -0.010512499999999996,
+          "correlation": -0.30851063829787223
+        },
+        {
+          "total_error_MeV": 0.23500000000000001,
+          "qcd_error_MeV": 0.245,
+          "qed_error_MeV": 0.135,
+          "covariance_MeV2": -0.011512499999999993,
+          "correlation": -0.34807256235827644
+        },
+        {
+          "total_error_MeV": 0.23500000000000001,
+          "qcd_error_MeV": 0.245,
+          "qed_error_MeV": 0.14500000000000002,
+          "covariance_MeV2": -0.012912499999999995,
+          "correlation": -0.3634764250527796
+        }
+      ]
+    }
+  },
+  "conditional_only": true,
+  "paired_samples_verified": false,
+  "accepted_as_empirical_covariance": false,
+  "prediction_passed": true
+}

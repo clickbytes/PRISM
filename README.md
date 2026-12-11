@@ -23,6 +23,7 @@ flowchart TD
 - [Research protocol](docs/RESEARCH_PROTOCOL.md) — execution, statistics and reporting.
 - [Mathematics](docs/MATHEMATICS.md) — quotient, Jacobian, Fisher, nuisance and scale flow.
 - [Roadmap](ROADMAP.md) — R00–R11 and acceptance criteria.
+- [Laboratory assignments](graphs/LAB_PLAN.md) and [packet register](graphs/lab-plan.json).
 - [Mutation graph](graphs/graph.json) and [graph guide](graphs/README.md) — D6 campaign.
 - [Dependency contracts](docs/SUBMODULES.md) and [lock](submodules.lock.json).
 - [R01 preregistration](research/R01-qcd/PROTOCOL.md) — first executable research specification.
@@ -35,4 +36,4 @@ cd PRISM
 git submodule update --init submodules/FRACTALS submodules/SEED-G
 git submodule status
 ```
-Do not fetch nested submodules automatically. The pinned research-boilerplate is a methodological reference; its full generated-record tooling is not yet installed in PRISM. See R00. No numerical engine is claimed implemented.
+Do not fetch nested submodules automatically. The [record workflow](workflow/README.md) builds the [current report](workflow/REPORT.md) from PRISM inputs using the pinned research-boilerplate. [Status](STATUS.md) records accepted stages and outstanding physical inputs.

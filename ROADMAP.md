@@ -1,6 +1,6 @@
 # Fixed initial roadmap
 
-All stages planned. Completion = stages with documented acceptance or defensible negative closure / 12. Report blocked separately, and do not inflate progress using new graph nodes.
+Consult [status](STATUS.md) for accepted stages and blockers. Completion = stages with documented acceptance or defensible negative closure / 12. Report blocked separately, and do not inflate progress using new graph nodes.
 
 | ID | Research question / method | Acceptance and output |
 |---|---|---|

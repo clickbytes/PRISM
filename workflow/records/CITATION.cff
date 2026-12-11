@@ -1,0 +1,6 @@
+cff-version: 1.2.0
+title: PRISM record workflow
+message: Cite the PRISM repository commit used.
+authors:
+  - name: PRISM contributors
+version: "0.2.0"

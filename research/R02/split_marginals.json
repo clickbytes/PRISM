@@ -1,0 +1,21 @@
+{
+  "source_id": "S-0003",
+  "citation": "Borsanyi et al., Science 347 (2015) 1452-1455, Table 1, DOI 10.1126/science.1257050, arXiv:1406.4088v2",
+  "observed_quantity": "neutron minus proton mass splitting",
+  "unit": "MeV",
+  "additive_relation": "T = QCD + QED at the source's stated linear order in alpha and delta_m",
+  "relation_ambiguity_order": "alpha * delta_m",
+  "quoted_error_resolution_MeV": 0.01,
+  "errors": {
+    "statistical": {
+      "total": 0.16,
+      "qcd": 0.17,
+      "qed": 0.07
+    },
+    "systematic": {
+      "total": 0.23,
+      "qcd": 0.24,
+      "qed": 0.14
+    }
+  }
+}
