@@ -1,0 +1,23 @@
+# D6 research graph
+
+53 planned nodes, 56 links. Research slots are not executed models. Actual mutation depth tracked separately; see protocol.
+
+```mermaid
+flowchart LR
+D0 --> QCD1[QCD D1] --> QCD2[D2] --> QCD3[D3] --> QCD4[D4] --> QCD5[D5] --> QCD6[D6]
+D0 --> FLAVOUR1[FLAVOUR D1] --> FLAVOUR2[D2] --> FLAVOUR3[D3] --> FLAVOUR4[D4] --> FLAVOUR5[D5] --> FLAVOUR6[D6]
+D0 --> NUCLEAR1[NUCLEAR D1] --> NUCLEAR2[D2] --> NUCLEAR3[D3] --> NUCLEAR4[D4] --> NUCLEAR5[D5] --> NUCLEAR6[D6]
+D0 --> CLOCKS1[CLOCKS D1] --> CLOCKS2[D2] --> CLOCKS3[D3] --> CLOCKS4[D4] --> CLOCKS5[D5] --> CLOCKS6[D6]
+D0 --> GRAVITY1[GRAVITY D1] --> GRAVITY2[D2] --> GRAVITY3[D3] --> GRAVITY4[D4] --> GRAVITY5[D5] --> GRAVITY6[D6]
+D0 --> COSMO1[COSMO D1] --> COSMO2[D2] --> COSMO3[D3] --> COSMO4[D4] --> COSMO5[D5] --> COSMO6[D6]
+D0 --> GEOMETRY1[GEOMETRY D1] --> GEOMETRY2[D2] --> GEOMETRY3[D3] --> GEOMETRY4[D4] --> GEOMETRY5[D5] --> GEOMETRY6[D6]
+D0 --> SCALING1[SCALING D1] --> SCALING2[D2] --> SCALING3[D3] --> SCALING4[D4] --> SCALING5[D5] --> SCALING6[D6]
+QCD2 --> X1
+NUCLEAR2 --> X1
+CLOCKS3 --> X2
+GRAVITY3 --> X2
+GEOMETRY4 --> X3
+SCALING4 --> X3
+FLAVOUR5 --> X4
+COSMO5 --> X4
+```

@@ -1,0 +1,42 @@
+[submodule "submodules/FRACTALS"]
+	path = submodules/FRACTALS
+	url = https://github.com/clickbytes/FRACTALS.git
+[submodule "submodules/SEED"]
+	path = submodules/SEED
+	url = https://github.com/clickbytes/SEED.git
+[submodule "submodules/SEED-G"]
+	path = submodules/SEED-G
+	url = https://github.com/clickbytes/SEED-G.git
+[submodule "submodules/MATTER"]
+	path = submodules/MATTER
+	url = https://github.com/clickbytes/MATTER.git
+[submodule "submodules/BABE"]
+	path = submodules/BABE
+	url = https://github.com/clickbytes/BABE.git
+[submodule "submodules/NICEIL"]
+	path = submodules/NICEIL
+	url = https://github.com/clickbytes/NICEIL.git
+[submodule "submodules/TRUTH"]
+	path = submodules/TRUTH
+	url = https://github.com/clickbytes/TRUTH.git
+[submodule "submodules/Objectivity"]
+	path = submodules/Objectivity
+	url = https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY.git
+[submodule "submodules/time-matters"]
+	path = submodules/time-matters
+	url = https://github.com/clickbytes/time-matters.git
+[submodule "submodules/mass-confusion"]
+	path = submodules/mass-confusion
+	url = https://github.com/clickbytes/mass-confusion.git
+[submodule "submodules/DESSERT"]
+	path = submodules/DESSERT
+	url = https://github.com/clickbytes/dessert.git
+[submodule "submodules/AVED"]
+	path = submodules/AVED
+	url = https://github.com/clickbytes/AVED.git
+[submodule "submodules/ASAP"]
+	path = submodules/ASAP
+	url = https://github.com/clickbytes/ASAP.git
+[submodule "submodules/research-boilerplate"]
+	path = submodules/research-boilerplate
+	url = https://github.com/clickbytes/research-boilerplate.git

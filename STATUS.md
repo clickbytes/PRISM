@@ -1,0 +1,3 @@
+# Status — 2026-12-11
+
+Documentation and dependency bootstrap only. R00–R11 research completion 0/12 (0%). All graph nodes planned; no physical model, source covariance audit, independent numerical reproduction, executable sensitivity engine or dashboard verified. Next: R00 then R01. FAFO is a methodology from the discussion; no accessible clickbytes/FAFO repository was found when initializing. Do not invent a gitlink. Research-boilerplate is pinned as a reference, not copied/installed. No license for new PRISM files chosen here; upstream licenses remain separate. Author may select project licensing before distribution/reuse.

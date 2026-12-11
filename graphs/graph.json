@@ -1,0 +1,759 @@
+{
+  "schema": "prism-plan/1",
+  "max_depth": 6,
+  "nodes": [
+    {
+      "id": "D0",
+      "depth": 0,
+      "parents": [],
+      "title": "Frozen SM/GR/EFT and synthetic controls",
+      "status": "PLANNED"
+    },
+    {
+      "id": "QCD-D1",
+      "depth": 1,
+      "parents": [
+        "D0"
+      ],
+      "title": "Quark mass sensitivity",
+      "status": "PLANNED",
+      "semantics": "research slot; actual physical mutation ancestry separately tracked"
+    },
+    {
+      "id": "QCD-D2",
+      "depth": 2,
+      "parents": [
+        "QCD-D1"
+      ],
+      "title": "Null direction",
+      "status": "PLANNED",
+      "semantics": "research slot; actual physical mutation ancestry separately tracked"
+    },
+    {
+      "id": "QCD-D3",
+      "depth": 3,
+      "parents": [
+        "QCD-D2"
+      ],
+      "title": "Kaon and hyperon bridge",
+      "status": "PLANNED",
+      "semantics": "research slot; actual physical mutation ancestry separately tracked"
+    },
+    {
+      "id": "QCD-D4",
+      "depth": 4,
+      "parents": [
+        "QCD-D3"
+      ],
+      "title": "RG threshold response",
+      "status": "PLANNED",
+      "semantics": "research slot; actual physical mutation ancestry separately tracked"
+    },
+    {
+      "id": "QCD-D5",
+      "depth": 5,
+      "parents": [
+        "QCD-D4"
+      ],
+      "title": "Reduced parameter hypothesis",
+      "status": "PLANNED",
+      "semantics": "research slot; actual physical mutation ancestry separately tracked"
+    },
+    {
+      "id": "QCD-D6",
+      "depth": 6,
+      "parents": [
+        "QCD-D5"
+      ],
+      "title": "Independent hadronic prediction",
+      "status": "PLANNED",
+      "semantics": "research slot; actual physical mutation ancestry separately tracked"
+    },
+    {
+      "id": "FLAVOUR-D1",
+      "depth": 1,
+      "parents": [
+        "D0"
+      ],
+      "title": "Yukawa textures",
+      "status": "PLANNED",
+      "semantics": "research slot; actual physical mutation ancestry separately tracked"
+    },
+    {
+      "id": "FLAVOUR-D2",
+      "depth": 2,
+      "parents": [
+        "FLAVOUR-D1"
+      ],
+      "title": "Mixing degeneracies",
+      "status": "PLANNED",
+      "semantics": "research slot; actual physical mutation ancestry separately tracked"
+    },
+    {
+      "id": "FLAVOUR-D3",
+      "depth": 3,
+      "parents": [
+        "FLAVOUR-D2"
+      ],
+      "title": "Neutrino/charged sector bridge",
+      "status": "PLANNED",
+      "semantics": "research slot; actual physical mutation ancestry separately tracked"
+    },
+    {
+      "id": "FLAVOUR-D4",
+      "depth": 4,
+      "parents": [
+        "FLAVOUR-D3"
+      ],
+      "title": "Common-scale running",
+      "status": "PLANNED",
+      "semantics": "research slot; actual physical mutation ancestry separately tracked"
+    },
+    {
+      "id": "FLAVOUR-D5",
+      "depth": 5,
+      "parents": [
+        "FLAVOUR-D4"
+      ],
+      "title": "Symmetry compression",
+      "status": "PLANNED",
+      "semantics": "research slot; actual physical mutation ancestry separately tracked"
+    },
+    {
+      "id": "FLAVOUR-D6",
+      "depth": 6,
+      "parents": [
+        "FLAVOUR-D5"
+      ],
+      "title": "Held-out mixing prediction",
+      "status": "PLANNED",
+      "semantics": "research slot; actual physical mutation ancestry separately tracked"
+    },
+    {
+      "id": "NUCLEAR-D1",
+      "depth": 1,
+      "parents": [
+        "D0"
+      ],
+      "title": "Binding response",
+      "status": "PLANNED",
+      "semantics": "research slot; actual physical mutation ancestry separately tracked"
+    },
+    {
+      "id": "NUCLEAR-D2",
+      "depth": 2,
+      "parents": [
+        "NUCLEAR-D1"
+      ],
+      "title": "Isotope blind directions",
+      "status": "PLANNED",
+      "semantics": "research slot; actual physical mutation ancestry separately tracked"
+    },
+    {
+      "id": "NUCLEAR-D3",
+      "depth": 3,
+      "parents": [
+        "NUCLEAR-D2"
+      ],
+      "title": "Clock and QCD bridge",
+      "status": "PLANNED",
+      "semantics": "research slot; actual physical mutation ancestry separately tracked"
+    },
+    {
+      "id": "NUCLEAR-D4",
+      "depth": 4,
+      "parents": [
+        "NUCLEAR-D3"
+      ],
+      "title": "Effective nuclear scale",
+      "status": "PLANNED",
+      "semantics": "research slot; actual physical mutation ancestry separately tracked"
+    },
+    {
+      "id": "NUCLEAR-D5",
+      "depth": 5,
+      "parents": [
+        "NUCLEAR-D4"
+      ],
+      "title": "Reduced response basis",
+      "status": "PLANNED",
+      "semantics": "research slot; actual physical mutation ancestry separately tracked"
+    },
+    {
+      "id": "NUCLEAR-D6",
+      "depth": 6,
+      "parents": [
+        "NUCLEAR-D5"
+      ],
+      "title": "Held-out isotope",
+      "status": "PLANNED",
+      "semantics": "research slot; actual physical mutation ancestry separately tracked"
+    },
+    {
+      "id": "CLOCKS-D1",
+      "depth": 1,
+      "parents": [
+        "D0"
+      ],
+      "title": "Clock ratios",
+      "status": "PLANNED",
+      "semantics": "research slot; actual physical mutation ancestry separately tracked"
+    },
+    {
+      "id": "CLOCKS-D2",
+      "depth": 2,
+      "parents": [
+        "CLOCKS-D1"
+      ],
+      "title": "Common mode removal",
+      "status": "PLANNED",
+      "semantics": "research slot; actual physical mutation ancestry separately tracked"
+    },
+    {
+      "id": "CLOCKS-D3",
+      "depth": 3,
+      "parents": [
+        "CLOCKS-D2"
+      ],
+      "title": "Nuclear/atomic bridge",
+      "status": "PLANNED",
+      "semantics": "research slot; actual physical mutation ancestry separately tracked"
+    },
+    {
+      "id": "CLOCKS-D4",
+      "depth": 4,
+      "parents": [
+        "CLOCKS-D3"
+      ],
+      "title": "Precision matched scale scan",
+      "status": "PLANNED",
+      "semantics": "research slot; actual physical mutation ancestry separately tracked"
+    },
+    {
+      "id": "CLOCKS-D5",
+      "depth": 5,
+      "parents": [
+        "CLOCKS-D4"
+      ],
+      "title": "Minimal coupling model",
+      "status": "PLANNED",
+      "semantics": "research slot; actual physical mutation ancestry separately tracked"
+    },
+    {
+      "id": "CLOCKS-D6",
+      "depth": 6,
+      "parents": [
+        "CLOCKS-D5"
+      ],
+      "title": "Independent clock pair",
+      "status": "PLANNED",
+      "semantics": "research slot; actual physical mutation ancestry separately tracked"
+    },
+    {
+      "id": "GRAVITY-D1",
+      "depth": 1,
+      "parents": [
+        "D0"
+      ],
+      "title": "Dilaton charges",
+      "status": "PLANNED",
+      "semantics": "research slot; actual physical mutation ancestry separately tracked"
+    },
+    {
+      "id": "GRAVITY-D2",
+      "depth": 2,
+      "parents": [
+        "GRAVITY-D1"
+      ],
+      "title": "Composition degeneracies",
+      "status": "PLANNED",
+      "semantics": "research slot; actual physical mutation ancestry separately tracked"
+    },
+    {
+      "id": "GRAVITY-D3",
+      "depth": 3,
+      "parents": [
+        "GRAVITY-D2"
+      ],
+      "title": "Clock/EEP bridge",
+      "status": "PLANNED",
+      "semantics": "research slot; actual physical mutation ancestry separately tracked"
+    },
+    {
+      "id": "GRAVITY-D4",
+      "depth": 4,
+      "parents": [
+        "GRAVITY-D3"
+      ],
+      "title": "Source and range dependence",
+      "status": "PLANNED",
+      "semantics": "research slot; actual physical mutation ancestry separately tracked"
+    },
+    {
+      "id": "GRAVITY-D5",
+      "depth": 5,
+      "parents": [
+        "GRAVITY-D4"
+      ],
+      "title": "Reduced scalar model",
+      "status": "PLANNED",
+      "semantics": "research slot; actual physical mutation ancestry separately tracked"
+    },
+    {
+      "id": "GRAVITY-D6",
+      "depth": 6,
+      "parents": [
+        "GRAVITY-D5"
+      ],
+      "title": "Independent EEP constraint",
+      "status": "PLANNED",
+      "semantics": "research slot; actual physical mutation ancestry separately tracked"
+    },
+    {
+      "id": "COSMO-D1",
+      "depth": 1,
+      "parents": [
+        "D0"
+      ],
+      "title": "CMB/BBN inputs",
+      "status": "PLANNED",
+      "semantics": "research slot; actual physical mutation ancestry separately tracked"
+    },
+    {
+      "id": "COSMO-D2",
+      "depth": 2,
+      "parents": [
+        "COSMO-D1"
+      ],
+      "title": "Nuisance degeneracies",
+      "status": "PLANNED",
+      "semantics": "research slot; actual physical mutation ancestry separately tracked"
+    },
+    {
+      "id": "COSMO-D3",
+      "depth": 3,
+      "parents": [
+        "COSMO-D2"
+      ],
+      "title": "Particle thresholds bridge",
+      "status": "PLANNED",
+      "semantics": "research slot; actual physical mutation ancestry separately tracked"
+    },
+    {
+      "id": "COSMO-D4",
+      "depth": 4,
+      "parents": [
+        "COSMO-D3"
+      ],
+      "title": "Epoch versus RG comparison",
+      "status": "PLANNED",
+      "semantics": "research slot; actual physical mutation ancestry separately tracked"
+    },
+    {
+      "id": "COSMO-D5",
+      "depth": 5,
+      "parents": [
+        "COSMO-D4"
+      ],
+      "title": "Reduced dynamical model",
+      "status": "PLANNED",
+      "semantics": "research slot; actual physical mutation ancestry separately tracked"
+    },
+    {
+      "id": "COSMO-D6",
+      "depth": 6,
+      "parents": [
+        "COSMO-D5"
+      ],
+      "title": "Independent likelihood",
+      "status": "PLANNED",
+      "semantics": "research slot; actual physical mutation ancestry separately tracked"
+    },
+    {
+      "id": "GEOMETRY-D1",
+      "depth": 1,
+      "parents": [
+        "D0"
+      ],
+      "title": "Representation quotient",
+      "status": "PLANNED",
+      "semantics": "research slot; actual physical mutation ancestry separately tracked"
+    },
+    {
+      "id": "GEOMETRY-D2",
+      "depth": 2,
+      "parents": [
+        "GEOMETRY-D1"
+      ],
+      "title": "Exact vs empirical null",
+      "status": "PLANNED",
+      "semantics": "research slot; actual physical mutation ancestry separately tracked"
+    },
+    {
+      "id": "GEOMETRY-D3",
+      "depth": 3,
+      "parents": [
+        "GEOMETRY-D2"
+      ],
+      "title": "Causal/phase bridge",
+      "status": "PLANNED",
+      "semantics": "research slot; actual physical mutation ancestry separately tracked"
+    },
+    {
+      "id": "GEOMETRY-D4",
+      "depth": 4,
+      "parents": [
+        "GEOMETRY-D3"
+      ],
+      "title": "Projectable flow",
+      "status": "PLANNED",
+      "semantics": "research slot; actual physical mutation ancestry separately tracked"
+    },
+    {
+      "id": "GEOMETRY-D5",
+      "depth": 5,
+      "parents": [
+        "GEOMETRY-D4"
+      ],
+      "title": "Invariant compression",
+      "status": "PLANNED",
+      "semantics": "research slot; actual physical mutation ancestry separately tracked"
+    },
+    {
+      "id": "GEOMETRY-D6",
+      "depth": 6,
+      "parents": [
+        "GEOMETRY-D5"
+      ],
+      "title": "Counterexample or prediction",
+      "status": "PLANNED",
+      "semantics": "research slot; actual physical mutation ancestry separately tracked"
+    },
+    {
+      "id": "SCALING-D1",
+      "depth": 1,
+      "parents": [
+        "D0"
+      ],
+      "title": "RG benchmark",
+      "status": "PLANNED",
+      "semantics": "research slot; actual physical mutation ancestry separately tracked"
+    },
+    {
+      "id": "SCALING-D2",
+      "depth": 2,
+      "parents": [
+        "SCALING-D1"
+      ],
+      "title": "Information rank",
+      "status": "PLANNED",
+      "semantics": "research slot; actual physical mutation ancestry separately tracked"
+    },
+    {
+      "id": "SCALING-D3",
+      "depth": 3,
+      "parents": [
+        "SCALING-D2"
+      ],
+      "title": "Cross-sector matching",
+      "status": "PLANNED",
+      "semantics": "research slot; actual physical mutation ancestry separately tracked"
+    },
+    {
+      "id": "SCALING-D4",
+      "depth": 4,
+      "parents": [
+        "SCALING-D3"
+      ],
+      "title": "Power/log-periodic alternative",
+      "status": "PLANNED",
+      "semantics": "research slot; actual physical mutation ancestry separately tracked"
+    },
+    {
+      "id": "SCALING-D5",
+      "depth": 5,
+      "parents": [
+        "SCALING-D4"
+      ],
+      "title": "Shared mechanism comparison",
+      "status": "PLANNED",
+      "semantics": "research slot; actual physical mutation ancestry separately tracked"
+    },
+    {
+      "id": "SCALING-D6",
+      "depth": 6,
+      "parents": [
+        "SCALING-D5"
+      ],
+      "title": "Held-out scale",
+      "status": "PLANNED",
+      "semantics": "research slot; actual physical mutation ancestry separately tracked"
+    },
+    {
+      "id": "X1",
+      "parents": [
+        "QCD-D2",
+        "NUCLEAR-D2"
+      ],
+      "depth": 3,
+      "title": "Cross-domain response",
+      "status": "PLANNED"
+    },
+    {
+      "id": "X2",
+      "parents": [
+        "CLOCKS-D3",
+        "GRAVITY-D3"
+      ],
+      "depth": 4,
+      "title": "Joint conditional design",
+      "status": "PLANNED"
+    },
+    {
+      "id": "X3",
+      "parents": [
+        "GEOMETRY-D4",
+        "SCALING-D4"
+      ],
+      "depth": 5,
+      "title": "Quotient-compatible information flow",
+      "status": "PLANNED"
+    },
+    {
+      "id": "X4",
+      "parents": [
+        "FLAVOUR-D5",
+        "COSMO-D5"
+      ],
+      "depth": 6,
+      "title": "Independent cross-sector prediction",
+      "status": "PLANNED"
+    }
+  ],
+  "edges": [
+    {
+      "from": "D0",
+      "to": "QCD-D1"
+    },
+    {
+      "from": "QCD-D1",
+      "to": "QCD-D2"
+    },
+    {
+      "from": "QCD-D2",
+      "to": "QCD-D3"
+    },
+    {
+      "from": "QCD-D3",
+      "to": "QCD-D4"
+    },
+    {
+      "from": "QCD-D4",
+      "to": "QCD-D5"
+    },
+    {
+      "from": "QCD-D5",
+      "to": "QCD-D6"
+    },
+    {
+      "from": "D0",
+      "to": "FLAVOUR-D1"
+    },
+    {
+      "from": "FLAVOUR-D1",
+      "to": "FLAVOUR-D2"
+    },
+    {
+      "from": "FLAVOUR-D2",
+      "to": "FLAVOUR-D3"
+    },
+    {
+      "from": "FLAVOUR-D3",
+      "to": "FLAVOUR-D4"
+    },
+    {
+      "from": "FLAVOUR-D4",
+      "to": "FLAVOUR-D5"
+    },
+    {
+      "from": "FLAVOUR-D5",
+      "to": "FLAVOUR-D6"
+    },
+    {
+      "from": "D0",
+      "to": "NUCLEAR-D1"
+    },
+    {
+      "from": "NUCLEAR-D1",
+      "to": "NUCLEAR-D2"
+    },
+    {
+      "from": "NUCLEAR-D2",
+      "to": "NUCLEAR-D3"
+    },
+    {
+      "from": "NUCLEAR-D3",
+      "to": "NUCLEAR-D4"
+    },
+    {
+      "from": "NUCLEAR-D4",
+      "to": "NUCLEAR-D5"
+    },
+    {
+      "from": "NUCLEAR-D5",
+      "to": "NUCLEAR-D6"
+    },
+    {
+      "from": "D0",
+      "to": "CLOCKS-D1"
+    },
+    {
+      "from": "CLOCKS-D1",
+      "to": "CLOCKS-D2"
+    },
+    {
+      "from": "CLOCKS-D2",
+      "to": "CLOCKS-D3"
+    },
+    {
+      "from": "CLOCKS-D3",
+      "to": "CLOCKS-D4"
+    },
+    {
+      "from": "CLOCKS-D4",
+      "to": "CLOCKS-D5"
+    },
+    {
+      "from": "CLOCKS-D5",
+      "to": "CLOCKS-D6"
+    },
+    {
+      "from": "D0",
+      "to": "GRAVITY-D1"
+    },
+    {
+      "from": "GRAVITY-D1",
+      "to": "GRAVITY-D2"
+    },
+    {
+      "from": "GRAVITY-D2",
+      "to": "GRAVITY-D3"
+    },
+    {
+      "from": "GRAVITY-D3",
+      "to": "GRAVITY-D4"
+    },
+    {
+      "from": "GRAVITY-D4",
+      "to": "GRAVITY-D5"
+    },
+    {
+      "from": "GRAVITY-D5",
+      "to": "GRAVITY-D6"
+    },
+    {
+      "from": "D0",
+      "to": "COSMO-D1"
+    },
+    {
+      "from": "COSMO-D1",
+      "to": "COSMO-D2"
+    },
+    {
+      "from": "COSMO-D2",
+      "to": "COSMO-D3"
+    },
+    {
+      "from": "COSMO-D3",
+      "to": "COSMO-D4"
+    },
+    {
+      "from": "COSMO-D4",
+      "to": "COSMO-D5"
+    },
+    {
+      "from": "COSMO-D5",
+      "to": "COSMO-D6"
+    },
+    {
+      "from": "D0",
+      "to": "GEOMETRY-D1"
+    },
+    {
+      "from": "GEOMETRY-D1",
+      "to": "GEOMETRY-D2"
+    },
+    {
+      "from": "GEOMETRY-D2",
+      "to": "GEOMETRY-D3"
+    },
+    {
+      "from": "GEOMETRY-D3",
+      "to": "GEOMETRY-D4"
+    },
+    {
+      "from": "GEOMETRY-D4",
+      "to": "GEOMETRY-D5"
+    },
+    {
+      "from": "GEOMETRY-D5",
+      "to": "GEOMETRY-D6"
+    },
+    {
+      "from": "D0",
+      "to": "SCALING-D1"
+    },
+    {
+      "from": "SCALING-D1",
+      "to": "SCALING-D2"
+    },
+    {
+      "from": "SCALING-D2",
+      "to": "SCALING-D3"
+    },
+    {
+      "from": "SCALING-D3",
+      "to": "SCALING-D4"
+    },
+    {
+      "from": "SCALING-D4",
+      "to": "SCALING-D5"
+    },
+    {
+      "from": "SCALING-D5",
+      "to": "SCALING-D6"
+    },
+    {
+      "from": "QCD-D2",
+      "to": "X1"
+    },
+    {
+      "from": "NUCLEAR-D2",
+      "to": "X1"
+    },
+    {
+      "from": "CLOCKS-D3",
+      "to": "X2"
+    },
+    {
+      "from": "GRAVITY-D3",
+      "to": "X2"
+    },
+    {
+      "from": "GEOMETRY-D4",
+      "to": "X3"
+    },
+    {
+      "from": "SCALING-D4",
+      "to": "X3"
+    },
+    {
+      "from": "FLAVOUR-D5",
+      "to": "X4"
+    },
+    {
+      "from": "COSMO-D5",
+      "to": "X4"
+    }
+  ]
+}

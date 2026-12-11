@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-11",
+  "recursive": false,
+  "dependencies": [
+    {
+      "path": "submodules/FRACTALS",
+      "url": "https://github.com/clickbytes/FRACTALS.git",
+      "sha": "609adf5b286ded622f355f9f67ca3a590a3a39c6",
+      "role": "Scale flows, QCD-001/002 hypotheses and 8D+F; reproduce rather than inherit claims"
+    },
+    {
+      "path": "submodules/SEED",
+      "url": "https://github.com/clickbytes/SEED.git",
+      "sha": "69425004d1baec92c87928e0598b3451e6bcff36",
+      "role": "UV parameters, FOUNDATION conditions, parameter-reduction candidates"
+    },
+    {
+      "path": "submodules/SEED-G",
+      "url": "https://github.com/clickbytes/SEED-G.git",
+      "sha": "c0584e7f0e127f667127c2bdbb1712d8582d86e6",
+      "role": "Typed dependency graph and formula provenance"
+    },
+    {
+      "path": "submodules/MATTER",
+      "url": "https://github.com/clickbytes/MATTER.git",
+      "sha": "4c7fbd0b5ddc7f50d860aff07a456f9bc0b302e7",
+      "role": "Relational state and coarse-graining contracts"
+    },
+    {
+      "path": "submodules/BABE",
+      "url": "https://github.com/clickbytes/BABE.git",
+      "sha": "c7fbd185ea1dc4324cb06d5c03e0fba32f8f488a",
+      "role": "8D+F domains and effective matter evolution"
+    },
+    {
+      "path": "submodules/NICEIL",
+      "url": "https://github.com/clickbytes/NICEIL.git",
+      "sha": "9c36a171e9bdcb4d3d167e66fa99bc1882358a37",
+      "role": "Nuclear binding, isotope and electronic response"
+    },
+    {
+      "path": "submodules/TRUTH",
+      "url": "https://github.com/clickbytes/TRUTH.git",
+      "sha": "fd136de73c56f5c652c0d8c9f3189bf4a91003b5",
+      "role": "Observation operators, instrumental bias and falsification"
+    },
+    {
+      "path": "submodules/Objectivity",
+      "url": "https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY.git",
+      "sha": "c9946cb371c8ea8a7d79e251bcbbe72737149b00",
+      "role": "Exact representation equivalences; test rather than assume"
+    },
+    {
+      "path": "submodules/time-matters",
+      "url": "https://github.com/clickbytes/time-matters.git",
+      "sha": "d5a13735bbb0a6959e480645c4eba931214e0908",
+      "role": "Clock and phase response, relativistic controls"
+    },
+    {
+      "path": "submodules/mass-confusion",
+      "url": "https://github.com/clickbytes/mass-confusion.git",
+      "sha": "02534cb51fda9150e8c7dae99a30a82f09aadac7",
+      "role": "Relative mass variation and recombination"
+    },
+    {
+      "path": "submodules/DESSERT",
+      "url": "https://github.com/clickbytes/dessert.git",
+      "sha": "531ad8e064572b3763bff2b9efa262b9f31e762a",
+      "role": "EFT thresholds, scalar sectors and RG"
+    },
+    {
+      "path": "submodules/AVED",
+      "url": "https://github.com/clickbytes/AVED.git",
+      "sha": "d17643a4955079bcaeb43b0497193840912726e8",
+      "role": "Scalar potentials and cosmological hypotheses"
+    },
+    {
+      "path": "submodules/ASAP",
+      "url": "https://github.com/clickbytes/ASAP.git",
+      "sha": "6d6c13436f10b9c886d2e9b2012d045adb5c9be1",
+      "role": "Spectroscopy and observational cross-checks"
+    },
+    {
+      "path": "submodules/research-boilerplate",
+      "url": "https://github.com/clickbytes/research-boilerplate.git",
+      "sha": "6a4b5c47813bae2562486289996d2f348b4a77fe",
+      "role": "Pinned methodological reference, not a fully installed runtime"
+    }
+  ],
+  "unresolved": [
+    "FAFO (repository not found)"
+  ]
+}
