@@ -36,4 +36,4 @@ cd PRISM
 git submodule update --init submodules/FRACTALS submodules/SEED-G
 git submodule status
 ```
-Do not fetch nested submodules automatically. The pinned research-boilerplate is a methodological reference; its full generated-record tooling is not yet installed in PRISM. See R00. No numerical engine is claimed implemented.
+Do not fetch nested submodules automatically. The [record workflow](workflow/README.md) builds the [current report](workflow/REPORT.md) from PRISM inputs using the pinned research-boilerplate. [Status](STATUS.md) records accepted stages and outstanding physical inputs.

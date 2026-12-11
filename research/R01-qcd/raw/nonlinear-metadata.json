@@ -1,0 +1,30 @@
+{
+  "input_commit": "b67fd796bff9ef79ff2a0f4957aab5cc5b77e4b0",
+  "input_git_blobs": {
+    "research/R01-qcd/PROTOCOL.md": "3ca6f9fedf67aeb563be38b9c2b1b61735e3d93c",
+    "research/R01-qcd/FREEZE.md": "841f65b06488977cb37f19840af0c5431b70f716"
+  },
+  "implementation_sha256": "d2dc245234a331b5c023bcbc3d0f628325befc0891d8c002b7bbca827e190603",
+  "output_sha256": {
+    "nonlinear.json": "aa8157f2719041593b8b11bd7f2cb8c859c6c5911672bd68c899fde24dcb2ef2",
+    "nonlinear.csv": "6e5218bde8e2a09683230993f16ba43e9f5cad7b5825ac065c9ac6b72af95646"
+  },
+  "command": "python research/R01-qcd/nonlinear.py --out <new-directory>",
+  "python": "3.14.7",
+  "numpy": "2.5.4",
+  "platform": "Windows-10-10.0.19044-SP0",
+  "machine": "AMD64",
+  "processor": "Intel64 Family 6 Model 151 Stepping 2, GenuineIntel",
+  "precision": "float64",
+  "compute": "CPU",
+  "blas_thread_limit": 1,
+  "gpu_bytes": 0,
+  "seed": 20261211,
+  "uses_random_numbers": false,
+  "evaluations": 115,
+  "max_evaluations": 10000,
+  "elapsed_seconds": 0.1617841999977827,
+  "memory_limit_gib": 80,
+  "solver": "Newton with central differences at 1e-5, unit Euclidean norm, target 1e-14",
+  "constrained_acceptance": true
+}

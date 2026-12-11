@@ -25,6 +25,9 @@ flowchart TD
   pilot["R01 · pilot"]
   analytic --> pilot
   nonlinear --> pilot
+  pilot --> physical_input_audit["R02 · physical source audit"]
+  physical_input_audit --> R02
+  physical_input_audit --> R03
   R02["R02 · R02"]
   pilot --> R02
   R03["R03 · R03"]

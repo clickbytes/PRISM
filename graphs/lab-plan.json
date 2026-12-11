@@ -102,7 +102,7 @@
       "inputs": "Accepted workflow and synthetic fixture with provenance",
       "artifact": "Common prediction commit",
       "acceptance": "Challenge rank and duplication controls; freeze equations, scenarios, seed and budget.",
-      "status": "ready",
+      "status": "accepted",
       "blocker": null
     },
     {
@@ -117,8 +117,8 @@
       "inputs": "Common prediction commit",
       "artifact": "Analytic matrix and full SVD",
       "acceptance": "Report both null spaces, spectra, rank and residuals under frozen rules.",
-      "status": "blocked",
-      "blocker": "Common prediction commit"
+      "status": "accepted",
+      "blocker": null
     },
     {
       "id": "nonlinear",
@@ -132,8 +132,8 @@
       "inputs": "Common prediction commit only",
       "artifact": "Independent finite differences and nonlinear scans",
       "acceptance": "Implement from equations and retain all scans and solver residuals.",
-      "status": "blocked",
-      "blocker": "Common prediction commit only"
+      "status": "accepted",
+      "blocker": null
     },
     {
       "id": "pilot",
@@ -148,15 +148,16 @@
       "inputs": "Both independently deposited outputs",
       "artifact": "R01 decision and R02/R03 handoffs",
       "acceptance": "Check protocol tolerances and scenarios; document empirical covariance gaps and failed runs.",
-      "status": "blocked",
-      "blocker": "Both independently deposited outputs"
+      "status": "accepted",
+      "blocker": null
     },
     {
       "id": "R02",
       "stage": "R02",
       "question": "Can quark and lepton inputs share one RG convention?",
       "dependencies": [
-        "pilot"
+        "pilot",
+        "physical-input-audit"
       ],
       "owner": "executor pending input review",
       "reviewer": "independent reviewer pending assignment",
@@ -171,7 +172,8 @@
       "stage": "R03",
       "question": "Can nuclear response be benchmarked?",
       "dependencies": [
-        "pilot"
+        "pilot",
+        "physical-input-audit"
       ],
       "owner": "executor pending input review",
       "reviewer": "independent reviewer pending assignment",
@@ -303,6 +305,21 @@
       "acceptance": "Archive replication or defensible negative or inconclusive verdict.",
       "status": "blocked",
       "blocker": "Frozen prediction and independent external benchmark"
+    },
+    {
+      "id": "physical-input-audit",
+      "stage": "R02",
+      "question": "Can a matched physical covariance be obtained for the QCD response?",
+      "dependencies": [
+        "pilot"
+      ],
+      "owner": "physics reader",
+      "reviewer": "independent source reviewer",
+      "inputs": "R00 source ledger and R01 shared-denominator controls",
+      "artifact": "T-0001 covariance availability and reuse audit",
+      "acceptance": "Identify compatible joint estimates, source groups, reuse terms and missing blocks.",
+      "status": "ready",
+      "blocker": null
     }
   ]
 }

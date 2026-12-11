@@ -1,0 +1,4 @@
+# Preserve the archived bytes used for run provenance.
+research/R01-qcd/raw/** -text
+research/R01-qcd/analytic.py -text
+research/R01-qcd/nonlinear.py -text

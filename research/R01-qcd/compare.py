@@ -25,11 +25,15 @@ def main():
     scans = nonlinear["scans"]
     residual = max(float(row["constrained_residual"]) for row in scans)
     null_residuals = [float(np.linalg.norm(j[:4] @ v)) for v in directions]
+    fd_null_residual = float(np.linalg.norm(fd[:4] @ directions[1]))
+    normalized = all(abs(v[1] - 1) < 1e-10 for v in directions)
     passed = (np.all((diff <= 1e-8) | (diff <= 1e-6 * np.abs(j)))
               and sorted(s["offset"] for s in scans) == [-0.05, -0.01, 0.01, 0.05]
-              and residual < 1e-9 and null_residuals[0] < 1e-10)
+              and residual < 1e-9 and null_residuals[0] < 1e-10
+              and fd_null_residual < 1e-10 and normalized)
     print(json.dumps({"max_derivative_difference": float(diff.max()),
                       "null_residuals_against_analytic": null_residuals,
+                      "fd_native_null_residual": fd_null_residual,
                       "projector_distance": float(np.linalg.norm(projectors[0] - projectors[1])),
                       "max_constrained_residual": residual,
                       "comparison_passed": bool(passed)}, indent=2, allow_nan=False))

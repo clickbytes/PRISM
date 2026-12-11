@@ -53,6 +53,9 @@ def stage(project, pin):
         if dest.exists():
             raise SystemExit(f"Duplicate question input: {path.name}")
         shutil.copyfile(path, dest)
+    evidence = ROOT / "research" / "R01-qcd"
+    if (evidence / "raw").is_dir():
+        shutil.copytree(evidence, project / "research/R01-qcd", ignore=shutil.ignore_patterns("__pycache__"))
     hypothesis = (ROOT / "HYPOTHESIS.md").read_text(encoding="utf-8")
     (project / "HYPOTHESIS.md").write_text(
         "**Version:** 0.2.0\n\n## Statement\n\n" + hypothesis.split("\n", 1)[1].lstrip(),

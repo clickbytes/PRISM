@@ -1,0 +1,32 @@
+{
+  "input_commit": "b67fd796bff9ef79ff2a0f4957aab5cc5b77e4b0",
+  "input_git_blobs": {
+    "questions/Q-0001.md": "46ce3d66f6480ed277829aa8d18fa2903addfc10",
+    "research/R01-qcd/PROTOCOL.md": "3ca6f9fedf67aeb563be38b9c2b1b61735e3d93c",
+    "research/R01-qcd/FREEZE.md": "841f65b06488977cb37f19840af0c5431b70f716"
+  },
+  "source_sha256": "89dec177b722affb69feb5edfbaa3b77780b75585a656da19bc2c95a7ae56c15",
+  "output_sha256": {
+    "analytic.json": "682ba847730ce1a4760f0eb76b2f1c0c003bdcec7e26f22e771a847946daf58c",
+    "analytic-spectra.csv": "6ff47b9ee7e9401383853ab1f2c97118c04db928ff629d56dbb0563016b71bf3"
+  },
+  "command": [
+    "python",
+    "research/R01-qcd/analytic.py",
+    "research\\R01-qcd\\raw"
+  ],
+  "replay": "From repository root, repeat the command using a fresh OUTDIR.",
+  "python": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+  "numpy": "2.5.4",
+  "platform": "Windows-10-10.0.19044-SP0",
+  "processor": "Intel64 Family 6 Model 151 Stepping 2, GenuineIntel",
+  "logical_cpu_count": 16,
+  "blas_threads_requested": 1,
+  "gpu_used": false,
+  "precision": "float64",
+  "seed": 20261211,
+  "rng": "PCG64",
+  "surrogate_evaluations": 0,
+  "duration_seconds": 0.2441307995468378,
+  "passed": true
+}

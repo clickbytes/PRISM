@@ -8,13 +8,13 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 | | |
 | --- | --- |
-| Claims | 0: none |
-| Questions | 3 open or proposed, of 4 |
+| Claims | 1: 1 computed |
+| Questions | 2 open or proposed, of 4 |
 | Decisions | 0 in force, 0 superseded |
-| Iterations | 2: 1 running, 1 closed |
+| Iterations | 2: 2 closed |
 | Sources | 1: 1 extract |
-| Open tasks | 0, of which 0 wait for a decision or for someone outside |
-| Changes, by the way each cut | 0 against, 0 for, 1 neutral |
+| Open tasks | 1, of which 0 wait for a decision or for someone outside |
+| Changes, by the way each cut | 0 against, 0 for, 2 neutral |
 
 ## What has been overturned
 
@@ -22,19 +22,18 @@ Nothing yet.
 
 ## What stands
 
-Nothing yet.
+- [C-0001](records/claims/C-0001.md) · computation, computed · At the reference point of the five-coordinate synthetic surrogate frozen at b67fd79, the four-observation log-response matrix has rank four and the additional kaon log-ratio row gives rank five at the specified relative cutoff.
 
 ## Open questions
 
 | Id | Question | Status | Needs | What would close it |
 | --- | --- | --- | --- | --- |
-| [Q-0001](../questions/Q-0001.md) | Can a kaon observable lift the QCD local blind direction? | proposed | data | Complete the checks in R01, archive numerical evidence and a decision. |
 | [Q-0002](records/questions/Q-0002.md) | Which exact representation equivalences survive scale flow? | proposed | data | Specify the transformation and the scale map, then prove invariance or exhibit a counterexample under the R07 conventions. |
 | [Q-0003](records/questions/Q-0003.md) | Does any reduced physical mechanism beat existing baselines on independent data? | proposed | data | Complete R10 and the independent R11 test under a frozen comparison and scoring rule. |
 
 ## Iterations under way
 
-- [I-0002](records/iterations/I-0002.md) · running · Test the frozen synthetic QCD rank prediction · on Q-0001
+None.
 
 ## What waits for a decision or for someone outside
 
