@@ -72,7 +72,7 @@
       "inputs": "Reviewed tooling and license inventory",
       "artifact": "Reproducible generator and validator",
       "acceptance": "Preserve seed documents and exclude all upstream example results.",
-      "status": "in progress",
+      "status": "accepted",
       "blocker": null
     },
     {
@@ -87,8 +87,8 @@
       "inputs": "Integrated workflow and both reviewed audits",
       "artifact": "R00 decision and input manifest",
       "acceptance": "Clean-copy source-to-report, malformed-record rejection, precommit and release checks.",
-      "status": "blocked",
-      "blocker": "Integrated workflow and both reviewed audits"
+      "status": "accepted",
+      "blocker": null
     },
     {
       "id": "freeze",
@@ -102,8 +102,8 @@
       "inputs": "Accepted workflow and synthetic fixture with provenance",
       "artifact": "Common prediction commit",
       "acceptance": "Challenge rank and duplication controls; freeze equations, scenarios, seed and budget.",
-      "status": "blocked",
-      "blocker": "Accepted workflow and synthetic fixture with provenance"
+      "status": "ready",
+      "blocker": null
     },
     {
       "id": "analytic",

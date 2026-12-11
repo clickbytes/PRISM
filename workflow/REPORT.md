@@ -9,9 +9,9 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | | |
 | --- | --- |
 | Claims | 0: none |
-| Questions | 4 open or proposed, of 4 |
+| Questions | 3 open or proposed, of 4 |
 | Decisions | 0 in force, 0 superseded |
-| Iterations | 1: 1 running |
+| Iterations | 1: 1 closed |
 | Sources | 1: 1 extract |
 | Open tasks | 0, of which 0 wait for a decision or for someone outside |
 | Changes, by the way each cut | 0 against, 0 for, 1 neutral |
@@ -31,11 +31,10 @@ Nothing yet.
 | [Q-0001](../questions/Q-0001.md) | Can a kaon observable lift the QCD local blind direction? | proposed | data | Complete the checks in R01, archive numerical evidence and a decision. |
 | [Q-0002](records/questions/Q-0002.md) | Which exact representation equivalences survive scale flow? | proposed | data | Specify the transformation and the scale map, then prove invariance or exhibit a counterexample under the R07 conventions. |
 | [Q-0003](records/questions/Q-0003.md) | Does any reduced physical mechanism beat existing baselines on independent data? | proposed | data | Complete R10 and the independent R11 test under a frozen comparison and scoring rule. |
-| [Q-0004](../questions/Q-0004.md) | Can PRISM trace the pilot inputs and reproduce its record workflow from a clean checkout? | proposed | data | Independently review both source audits. In a clean checkout generate a report from a source record, reject a malformed record, and pass commit and version checks without importing upstream example findings. |
 
 ## Iterations under way
 
-- [I-0001](records/iterations/I-0001.md) · running · Trace the QCD pilot inputs and test the record workflow · on Q-0004
+None.
 
 ## What waits for a decision or for someone outside
 
