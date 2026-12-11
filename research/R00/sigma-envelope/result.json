@@ -1,0 +1,65 @@
+{
+  "status": "PASS_SOURCE_ANCHORED_SCENARIO_NOT_EMPIRICAL",
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "sympy": "1.14.0"
+  },
+  "grid_points": 194481,
+  "mass_reference_MeV": 938.9187556850001,
+  "a_b_center": [
+    0.04654289813192422,
+    0.030460569486797085
+  ],
+  "boxes": {
+    "a": [
+      0.03887450301636691,
+      0.05421129324748153
+    ],
+    "b": [
+      0.010650548771607373,
+      0.0502705902019868
+    ],
+    "r": [
+      25.0,
+      30.0
+    ],
+    "k": [
+      0.5,
+      1.5
+    ]
+  },
+  "central": {
+    "null_light_to_strange": 0.0671740928994403,
+    "kaon_log_sensitivity": 0.44994938300491166,
+    "det": 0.39439325228732286,
+    "min_singular": 0.42204537103953804,
+    "kaon_percent_at_strange_log_0.01": 0.45103737239866604
+  },
+  "ranges": {
+    "kaon_log_sensitivity": [
+      0.4265539655199437,
+      0.4726950701287891
+    ],
+    "det": [
+      0.28522941097394117,
+      0.5449293728371278
+    ],
+    "min_singular_grid": [
+      0.3931378821225976,
+      0.4493900772559906
+    ],
+    "kaon_percent_at_strange_log_0.01": [
+      0.4275378931272389,
+      0.47388864133628417
+    ]
+  },
+  "max_nonlinear_log_residual": 6.661338147750941e-16,
+  "max_linear_null_residual": 1.3877787807814457e-17,
+  "rank4_everywhere": true,
+  "rank5_everywhere": true,
+  "negative_control_rank": 4,
+  "positive_fixture_sensitivity": 0.4499501958576834,
+  "covariance": null,
+  "R00_R01_closed": false
+}
