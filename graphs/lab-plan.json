@@ -165,7 +165,7 @@
       "artifact": "Flavour parameter map",
       "acceptance": "Match thresholds and mixing; identify fitted inputs.",
       "status": "blocked",
-      "blocker": "Validated QCD parameter map and scheme"
+      "blocker": "Matched source-level physical covariance, compatible conventions and validated adapter inputs"
     },
     {
       "id": "R03",
@@ -181,7 +181,7 @@
       "artifact": "Correlated nuclear response",
       "acceptance": "Reproduce binding or decay benchmark with correlated errors.",
       "status": "blocked",
-      "blocker": "Physical QCD sensitivities with correlations and NICEIL benchmark"
+      "blocker": "Matched source-level physical covariance, compatible conventions and validated adapter inputs"
     },
     {
       "id": "R04",
@@ -313,11 +313,41 @@
       "dependencies": [
         "pilot"
       ],
-      "owner": "physics reader",
-      "reviewer": "independent source reviewer",
+      "owner": "coordinator",
+      "reviewer": "independent reviewer",
       "inputs": "R00 source ledger and R01 shared-denominator controls",
-      "artifact": "T-0001 covariance availability and reuse audit",
+      "artifact": "research/R02/source-scout.md and conditional split covariance check",
       "acceptance": "Identify compatible joint estimates, source groups, reuse terms and missing blocks.",
+      "status": "in progress",
+      "blocker": null
+    },
+    {
+      "id": "source-scout",
+      "stage": "R02",
+      "question": "Can published sources supply the joint QCD response covariance?",
+      "dependencies": [
+        "pilot"
+      ],
+      "owner": "coordinator",
+      "reviewer": "independent reviewer",
+      "inputs": "R00 source ledger and R01 covariance requirements",
+      "artifact": "research/R02/source-scout.md",
+      "acceptance": "Identify primary sources, joint outputs, source groups, convention and specific missing covariance fields.",
+      "status": "accepted",
+      "blocker": null
+    },
+    {
+      "id": "split-covariance-scenario",
+      "stage": "R02",
+      "question": "Do rounded published marginals constrain QCD/QED component covariance?",
+      "dependencies": [
+        "source-scout"
+      ],
+      "owner": "coordinator",
+      "reviewer": "independent reviewer",
+      "inputs": "Frozen prediction and Borsanyi Table 1 marginal uncertainties",
+      "artifact": "Conditional covariance envelope with script and provenance",
+      "acceptance": "Compute central conditional covariance and exhaustive rounding intervals; retain BLOCKED if sample pairing is unavailable.",
       "status": "ready",
       "blocker": null
     }

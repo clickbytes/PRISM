@@ -12,7 +12,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | Questions | 2 open or proposed, of 4 |
 | Decisions | 0 in force, 0 superseded |
 | Iterations | 2: 2 closed |
-| Sources | 1: 1 extract |
+| Sources | 3: 3 extract |
 | Open tasks | 1, of which 0 wait for a decision or for someone outside |
 | Changes, by the way each cut | 0 against, 0 for, 2 neutral |
 
@@ -54,3 +54,23 @@ The pinned build.py specifies the validation, generation and comparison sequence
 The dependency audit examined the workflow entry points and license metadata. Computational and experimental claims require their own sources.
 
 [Source record](records/sources/S-0001.md)
+
+### S-0002 · Joint lattice-QCD nucleon sigma terms on CLS ensembles
+
+Reading level: extract. Accessed 2026-12-11.
+
+The authors define $\sigma_{\pi N}=m_l\langle N|\bar u u+\bar d d|N\rangle$ and $\sigma_s=m_s\langle N|\bar s s|N\rangle$. They state that their fits account for correlations among the sigma terms and lattice spacing. They bootstrap binned data with bin size two, use $\sqrt{t_0}=0.14464(87)$ fm to set scale, and report $\sigma_{\pi N}=43.7(1.2)(3.4)$ MeV, $\sigma_0=41.3(1.2)(3.4)$ MeV and $\sigma_s=28.6(6.2)(7.0)$ MeV. The listed errors are statistical then systematic. Ensemble E250 has $M_\pi=128$ MeV and $M_K=489$ MeV. The paper assumes exact isospin symmetry throughout.
+
+This is an extract reading of the cited equations, ensemble table and fit/result section, not a full-text verification of every claim. The article reports marginal final errors and does not print the joint covariance or paired bootstrap replicas in the inspected text. The publisher supplemental link resolved to the article in the available browser, so the supplement itself has not been audited. The paper does not provide an electromagnetic neutron-proton component. The CC BY 4.0 notice covers the article. Reuse terms for CLS gauge configurations and any supplementary numerical files have not been established.
+
+[Source record](records/sources/S-0002.md)
+
+### S-0003 · QCD and QED contributions to the neutron-proton mass difference
+
+Reading level: extract. Accessed 2026-12-11.
+
+Table 1 reports $m_n-m_p=1.51(16)(23)$ MeV, its QCD component $2.52(17)(24)$ MeV, and QED component $-1.00(07)(14)$ MeV. The authors report statistical errors from 2000 bootstrap samples and systematic errors from an AIC-weighted histogram over fit choices. Supplementary Eq. (S37) treats isospin breaking to linear order in $\alpha$ and $\delta m=m_d-m_u$. The separation convention has an ambiguity at order $\alpha\delta m$. The complete extrapolation procedure is repeated on 2000 bootstrap samples.
+
+This is an extract reading of the main result and relevant supplementary sections, not a full-text review of every method. The public paper gives marginal errors, but the inspected paper does not supply paired bootstrap values for the total, QCD and QED components. The marginal uncertainties therefore cannot be used as an observed covariance without verifying sample alignment and the systematic-model pairing. The arXiv page records a non-exclusive distribution license for the manuscript. That notice does not establish reuse rights for simulation data or any missing samples.
+
+[Source record](records/sources/S-0003.md)
