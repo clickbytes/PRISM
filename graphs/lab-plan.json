@@ -311,15 +311,16 @@
       "stage": "R02",
       "question": "Can a matched physical covariance be obtained for the QCD response?",
       "dependencies": [
-        "pilot"
+        "source-scout",
+        "split-covariance-scenario"
       ],
       "owner": "coordinator",
       "reviewer": "independent reviewer",
       "inputs": "R00 source ledger and R01 shared-denominator controls",
-      "artifact": "research/R02/source-scout.md and conditional split covariance check",
+      "artifact": "research/R02/source-scout.md and research/R02/split-covariance-result.md",
       "acceptance": "Identify compatible joint estimates, source groups, reuse terms and missing blocks.",
-      "status": "in progress",
-      "blocker": null
+      "status": "blocked",
+      "blocker": "Paired bootstrap values, systematic-model pairings, data-use terms and the joint calibration covariance are unavailable in the inspected public sources."
     },
     {
       "id": "source-scout",
@@ -346,9 +347,9 @@
       "owner": "coordinator",
       "reviewer": "independent reviewer",
       "inputs": "Frozen prediction and Borsanyi Table 1 marginal uncertainties",
-      "artifact": "Conditional covariance envelope with script and provenance",
-      "acceptance": "Compute central conditional covariance and exhaustive rounding intervals; retain BLOCKED if sample pairing is unavailable.",
-      "status": "ready",
+      "artifact": "research/R02/split-covariance-result.md, script and corrected split-summary-v2 run",
+      "acceptance": "Independently verify the conditional covariance and rounding envelope; preserve the empirical-covariance blocker if sample pairing is unavailable.",
+      "status": "accepted",
       "blocker": null
     }
   ]

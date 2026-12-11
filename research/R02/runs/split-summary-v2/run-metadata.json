@@ -1,0 +1,25 @@
+{
+  "input_commit": "c7ac51bfdee837bb7955cf5224f8c1ef1527cf30",
+  "input_git_blobs": {
+    "research/R02/split_marginals.json": "e4c99e9d04db5a748e514632af4dc43ad51d8595",
+    "research/R02/split-covariance-prediction.md": "1322627a709a0d09d0d058a1874cab31b75eaa30",
+    "workflow/records/sources/S-0003.md": "74bff98984144fd0a0ba105815e6891be96a9d03"
+  },
+  "implementation_sha256": "3e0ce15c264c9537379f61d4d2cb3aba804bef3bca2225661e681a6ef83cd77a",
+  "output_sha256": {
+    "conditional-covariance.json": "6e5d98f056c1fda5479f9241ed3f02cc41564ce6487ce3b7d4f3b8d0e19e2c79",
+    "conditional-covariance.csv": "06a8b0104327eba79a8f8bed79a69a8eb6529361fae3d78f7aab01ee351aa64b"
+  },
+  "command": [
+    "python",
+    "research/R02/compute_split_covariance.py",
+    "research\\R02\\runs\\split-summary-v2"
+  ],
+  "python": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.19044-SP0",
+  "precision": "IEEE-754 binary64",
+  "method": "exhaustive interval-endpoint evaluation, no random draws",
+  "elapsed_seconds": 0.25223289988934994,
+  "paired_samples_verified": false,
+  "prediction_passed": true
+}
