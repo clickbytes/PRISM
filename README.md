@@ -23,6 +23,7 @@ flowchart TD
 - [Research protocol](docs/RESEARCH_PROTOCOL.md) — execution, statistics and reporting.
 - [Mathematics](docs/MATHEMATICS.md) — quotient, Jacobian, Fisher, nuisance and scale flow.
 - [Roadmap](ROADMAP.md) — R00–R11 and acceptance criteria.
+- [Laboratory assignments](graphs/LAB_PLAN.md) and [packet register](graphs/lab-plan.json).
 - [Mutation graph](graphs/graph.json) and [graph guide](graphs/README.md) — D6 campaign.
 - [Dependency contracts](docs/SUBMODULES.md) and [lock](submodules.lock.json).
 - [R01 preregistration](research/R01-qcd/PROTOCOL.md) — first executable research specification.

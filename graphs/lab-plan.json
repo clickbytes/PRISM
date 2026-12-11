@@ -1,0 +1,308 @@
+{
+  "stages": 12,
+  "packages": [
+    {
+      "id": "open",
+      "stage": "R00",
+      "question": "Q-0004",
+      "dependencies": [],
+      "owner": "coordinator",
+      "reviewer": "reviewer",
+      "inputs": "Bootstrap question index and roadmap",
+      "artifact": "questions/Q-0004.md",
+      "acceptance": "Commit prediction and reserve IDs before audit results.",
+      "status": "accepted",
+      "blocker": null
+    },
+    {
+      "id": "physics",
+      "stage": "R00",
+      "question": "Q-0004",
+      "dependencies": [
+        "open"
+      ],
+      "owner": "physics reader",
+      "reviewer": "reviewer",
+      "inputs": "Pinned FRACTALS and pilot protocol",
+      "artifact": "research/R00/physics-audit.md",
+      "acceptance": "Trace values, units, shared observations, reading levels and missing correlations.",
+      "status": "accepted",
+      "blocker": null
+    },
+    {
+      "id": "dependencies",
+      "stage": "R00",
+      "question": "Q-0004",
+      "dependencies": [
+        "open"
+      ],
+      "owner": "dependency reader",
+      "reviewer": "reviewer",
+      "inputs": "Direct gitlinks and submodules.lock.json",
+      "artifact": "research/R00/dependency-audit.md",
+      "acceptance": "Verify versions, paths, licenses and available tooling.",
+      "status": "accepted",
+      "blocker": null
+    },
+    {
+      "id": "review-audits",
+      "stage": "R00",
+      "question": "Q-0004",
+      "dependencies": [
+        "physics",
+        "dependencies"
+      ],
+      "owner": "reviewer",
+      "reviewer": "coordinator",
+      "inputs": "Both audit ledgers",
+      "artifact": "Independent audit findings",
+      "acceptance": "Verify provenance from pinned sources and resolve material discrepancies.",
+      "status": "accepted",
+      "blocker": null
+    },
+    {
+      "id": "workflow",
+      "stage": "R00",
+      "question": "Q-0004",
+      "dependencies": [
+        "review-audits"
+      ],
+      "owner": "tooling executor",
+      "reviewer": "reviewer",
+      "inputs": "Reviewed tooling and license inventory",
+      "artifact": "Reproducible generator and validator",
+      "acceptance": "Preserve seed documents and exclude all upstream example results.",
+      "status": "in progress",
+      "blocker": null
+    },
+    {
+      "id": "accept-workflow",
+      "stage": "R00",
+      "question": "Q-0004",
+      "dependencies": [
+        "workflow"
+      ],
+      "owner": "coordinator",
+      "reviewer": "reviewer",
+      "inputs": "Integrated workflow and both reviewed audits",
+      "artifact": "R00 decision and input manifest",
+      "acceptance": "Clean-copy source-to-report, malformed-record rejection, precommit and release checks.",
+      "status": "blocked",
+      "blocker": "Integrated workflow and both reviewed audits"
+    },
+    {
+      "id": "freeze",
+      "stage": "R01",
+      "question": "Q-0001",
+      "dependencies": [
+        "accept-workflow"
+      ],
+      "owner": "coordinator",
+      "reviewer": "adversary",
+      "inputs": "Accepted workflow and synthetic fixture with provenance",
+      "artifact": "Common prediction commit",
+      "acceptance": "Challenge rank and duplication controls; freeze equations, scenarios, seed and budget.",
+      "status": "blocked",
+      "blocker": "Accepted workflow and synthetic fixture with provenance"
+    },
+    {
+      "id": "analytic",
+      "stage": "R01",
+      "question": "Q-0001",
+      "dependencies": [
+        "freeze"
+      ],
+      "owner": "executor A",
+      "reviewer": "numerical reviewer",
+      "inputs": "Common prediction commit",
+      "artifact": "Analytic matrix and full SVD",
+      "acceptance": "Report both null spaces, spectra, rank and residuals under frozen rules.",
+      "status": "blocked",
+      "blocker": "Common prediction commit"
+    },
+    {
+      "id": "nonlinear",
+      "stage": "R01",
+      "question": "Q-0001",
+      "dependencies": [
+        "freeze"
+      ],
+      "owner": "executor B",
+      "reviewer": "numerical reviewer",
+      "inputs": "Common prediction commit only",
+      "artifact": "Independent finite differences and nonlinear scans",
+      "acceptance": "Implement from equations and retain all scans and solver residuals.",
+      "status": "blocked",
+      "blocker": "Common prediction commit only"
+    },
+    {
+      "id": "pilot",
+      "stage": "R01",
+      "question": "Q-0001",
+      "dependencies": [
+        "analytic",
+        "nonlinear"
+      ],
+      "owner": "coordinator",
+      "reviewer": "numerical reviewer",
+      "inputs": "Both independently deposited outputs",
+      "artifact": "R01 decision and R02/R03 handoffs",
+      "acceptance": "Check protocol tolerances and scenarios; document empirical covariance gaps and failed runs.",
+      "status": "blocked",
+      "blocker": "Both independently deposited outputs"
+    },
+    {
+      "id": "R02",
+      "stage": "R02",
+      "question": "Can quark and lepton inputs share one RG convention?",
+      "dependencies": [
+        "pilot"
+      ],
+      "owner": "executor pending input review",
+      "reviewer": "independent reviewer pending assignment",
+      "inputs": "Validated QCD parameter map and scheme",
+      "artifact": "Flavour parameter map",
+      "acceptance": "Match thresholds and mixing; identify fitted inputs.",
+      "status": "blocked",
+      "blocker": "Validated QCD parameter map and scheme"
+    },
+    {
+      "id": "R03",
+      "stage": "R03",
+      "question": "Can nuclear response be benchmarked?",
+      "dependencies": [
+        "pilot"
+      ],
+      "owner": "executor pending input review",
+      "reviewer": "independent reviewer pending assignment",
+      "inputs": "Physical QCD sensitivities with correlations and NICEIL benchmark",
+      "artifact": "Correlated nuclear response",
+      "acceptance": "Reproduce binding or decay benchmark with correlated errors.",
+      "status": "blocked",
+      "blocker": "Physical QCD sensitivities with correlations and NICEIL benchmark"
+    },
+    {
+      "id": "R04",
+      "stage": "R04",
+      "question": "Which clock ratios resolve parameter variations?",
+      "dependencies": [
+        "R03"
+      ],
+      "owner": "executor pending input review",
+      "reviewer": "independent reviewer pending assignment",
+      "inputs": "Validated nuclear response and clock sensitivities",
+      "artifact": "Clock ratio adapter",
+      "acceptance": "Verify relativistic and nuclear corrections and common-mode control.",
+      "status": "blocked",
+      "blocker": "Validated nuclear response and clock sensitivities"
+    },
+    {
+      "id": "R05",
+      "stage": "R05",
+      "question": "Which combinations do composition tests resolve?",
+      "dependencies": [
+        "R03"
+      ],
+      "owner": "executor pending input review",
+      "reviewer": "independent reviewer pending assignment",
+      "inputs": "Nuclear response and experimental covariance",
+      "artifact": "Composition response adapter",
+      "acceptance": "Reproduce dilaton charges and source coupling.",
+      "status": "blocked",
+      "blocker": "Nuclear response and experimental covariance"
+    },
+    {
+      "id": "R06",
+      "stage": "R06",
+      "question": "Can cross-domain uncertainties be propagated jointly?",
+      "dependencies": [
+        "R02",
+        "R04",
+        "R05"
+      ],
+      "owner": "executor pending input review",
+      "reviewer": "independent reviewer pending assignment",
+      "inputs": "Matched flavour, clock and composition adapters with shared source IDs",
+      "artifact": "Joint covariance",
+      "acceptance": "Verify chain rule and invariance to duplicated observations.",
+      "status": "blocked",
+      "blocker": "Matched flavour, clock and composition adapters with shared source IDs"
+    },
+    {
+      "id": "R07",
+      "stage": "R07",
+      "question": "How does information vary at matched precision?",
+      "dependencies": [
+        "R06"
+      ],
+      "owner": "executor pending input review",
+      "reviewer": "independent reviewer pending assignment",
+      "inputs": "Joint covariance, parameter metric and RG baseline",
+      "artifact": "Scale scan",
+      "acceptance": "Report uncertainty bands at matched precision.",
+      "status": "blocked",
+      "blocker": "Joint covariance, parameter metric and RG baseline"
+    },
+    {
+      "id": "R08",
+      "stage": "R08",
+      "question": "Which perturbation directions are shared?",
+      "dependencies": [
+        "R06"
+      ],
+      "owner": "executor pending input review",
+      "reviewer": "independent reviewer pending assignment",
+      "inputs": "Matched parameter subspaces and joint covariance",
+      "artifact": "Subspace comparison",
+      "acceptance": "Test angles against bootstrap and null controls.",
+      "status": "blocked",
+      "blocker": "Matched parameter subspaces and joint covariance"
+    },
+    {
+      "id": "R09",
+      "stage": "R09",
+      "question": "Which next measurement is informative?",
+      "dependencies": [
+        "R07",
+        "R08"
+      ],
+      "owner": "executor pending input review",
+      "reviewer": "independent reviewer pending assignment",
+      "inputs": "Matched scale scan and validated subspace comparison",
+      "artifact": "Measurement design",
+      "acceptance": "Beat or report failure against cheap and random held-out baselines.",
+      "status": "blocked",
+      "blocker": "Matched scale scan and validated subspace comparison"
+    },
+    {
+      "id": "R10",
+      "stage": "R10",
+      "question": "Does a reduced mechanism outperform standard baselines?",
+      "dependencies": [
+        "R09"
+      ],
+      "owner": "executor pending input review",
+      "reviewer": "independent reviewer pending assignment",
+      "inputs": "Validated measurement design and frozen scores",
+      "artifact": "Mechanism comparison",
+      "acceptance": "Compare matched baselines with all parameter costs.",
+      "status": "blocked",
+      "blocker": "Validated measurement design and frozen scores"
+    },
+    {
+      "id": "R11",
+      "stage": "R11",
+      "question": "Does the frozen external prediction survive replication?",
+      "dependencies": [
+        "R10"
+      ],
+      "owner": "executor pending input review",
+      "reviewer": "independent reviewer pending assignment",
+      "inputs": "Frozen prediction and independent external benchmark",
+      "artifact": "Falsification report",
+      "acceptance": "Archive replication or defensible negative or inconclusive verdict.",
+      "status": "blocked",
+      "blocker": "Frozen prediction and independent external benchmark"
+    }
+  ]
+}
