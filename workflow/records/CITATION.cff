@@ -3,4 +3,4 @@ title: PRISM record workflow
 message: Cite the PRISM repository commit used.
 authors:
   - name: PRISM contributors
-version: "0.1.0"
+version: "0.2.0"

@@ -55,7 +55,7 @@ def stage(project, pin):
         shutil.copyfile(path, dest)
     hypothesis = (ROOT / "HYPOTHESIS.md").read_text(encoding="utf-8")
     (project / "HYPOTHESIS.md").write_text(
-        "**Version:** 0.1.0\n\n## Statement\n\n" + hypothesis.split("\n", 1)[1].lstrip(),
+        "**Version:** 0.2.0\n\n## Statement\n\n" + hypothesis.split("\n", 1)[1].lstrip(),
         encoding="utf-8",
     )
 
