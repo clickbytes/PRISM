@@ -1,0 +1,7 @@
+# R00 / fixture preflight — frozen 2026-12-11
+
+Scope: environment and mathematical smoke test for the existing R01 protocol, not execution/closure of physical R01. Source: research/R01-qcd/PROTOCOL.md at c8c46da4d075c7f95a8a1a32891aa7924c93e5cb. All five coordinates are log offsets, all coefficients synthetic. Missing empirical covariance remains UNKNOWN. No new model mutation. No license decision, submodule change or release.
+
+Run the fixture with Python 3, NumPy/SciPy CPU float64: analytic J4 and kaon row, independently finite-difference explicit nonlinear surrogate at 1e-3, 1e-4, 1e-5, 1e-6 (elementwise rtol=1e-6, atol=1e-8), full SVD with relative tolerance 1e-10, null residual infinity norm <1e-10, duplicate-row rank remains 4, kaon rank 5. At fixed strange log offset ±0.01 and ±0.05, compare linear null perturbation with a nonlinear solve of the four constraints (max log residual <1e-9, verify actual predictions). Report kaon shift for each. Report absolute singular values, null basis, rank and tolerance; no data-derived covariance assumed. Do not assign new physical meaning to fixture results. Deterministic calculations, no random draw.
+
+Acceptance: all listed numerical gates pass, archive code and stdout/JSON and environment, or record failure. This is a preflight only; R00 still requires full source/covariance audit and installed validated research-boilerplate workflow, then independent physical R01. Fixed roadmap completion stays 0/12. Owner requested mainline work; do not overwrite existing records. No release.
