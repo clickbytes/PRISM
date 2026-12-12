@@ -84,7 +84,7 @@
       "path": "submodules/research-boilerplate",
       "url": "https://github.com/clickbytes/research-boilerplate.git",
       "sha": "6a4b5c47813bae2562486289996d2f348b4a77fe",
-      "role": "Pinned methodological reference, not a fully installed runtime"
+      "role": "Pinned tools and templates required by workflow/run.py for the records profile"
     }
   ],
   "unresolved": [

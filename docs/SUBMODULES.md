@@ -17,6 +17,8 @@ Direct gitlinks below pin snapshots; they do not imply verified APIs or scientif
 | submodules/DESSERT | [dessert](https://github.com/clickbytes/dessert/tree/531ad8e064572b3763bff2b9efa262b9f31e762a) | `531ad8e06457` | EFT thresholds, scalar sectors and RG |
 | submodules/AVED | [AVED](https://github.com/clickbytes/AVED/tree/d17643a4955079bcaeb43b0497193840912726e8) | `d17643a49550` | Scalar potentials and cosmological hypotheses |
 | submodules/ASAP | [ASAP](https://github.com/clickbytes/ASAP/tree/6d6c13436f10b9c886d2e9b2012d045adb5c9be1) | `6d6c13436f10` | Spectroscopy and observational cross-checks |
-| submodules/research-boilerplate | [research-boilerplate](https://github.com/clickbytes/research-boilerplate/tree/6a4b5c47813bae2562486289996d2f348b4a77fe) | `6a4b5c47813b` | Pinned methodological reference, not a fully installed runtime |
+| submodules/research-boilerplate | [research-boilerplate](https://github.com/clickbytes/research-boilerplate/tree/6a4b5c47813bae2562486289996d2f348b4a77fe) | `6a4b5c47813b` | Pinned tools and templates required by workflow/run.py for the records profile |
 
 FAFO is a methodological reference only: repository lookup returned not found. FOUNDATION is a SEED research direction, not a fabricated separate submodule. Optional future external tools remain references until R00 verifies compatibility. No adapter implemented yet.
+
+The graph profile checks the local plan with no nested checkout. The r01 profile requires PRISM history through commit b67fd796bff9ef79ff2a0f4957aab5cc5b77e4b0 for the archived numerical replay.
