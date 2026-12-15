@@ -7,3 +7,18 @@ P-08–P-12: recover centre from n=∇P/|∇P|, D=I−nnᵀ, solve (ΣD)C=ΣDX; 
 ## Integration gate
 
 Preserve original findings, nulls and evidence lineage. Imported IDs refer to the dated handoff, not this repo's registry. Native tests/build, allocation of IDs and fresh frozen protocol are pending; do not promote or change existing status until those gates and review pass. No code, generated registers, pins, or release versions changed by this intake.
+
+## Identifiability under a change of measurement
+
+15 December 2026 · External exploratory follow-up · [Physical property inheritance and emergence](https://github.com/clickbytes/HARMONY/tree/b26041f075ef99eaebfa29c7800c3da161c0b605/research/experiments/R-PROPERTY-INHERITANCE). The linked HARMONY archive contains the cited paths, assumptions, proofs, numerical controls and negative results.
+
+Fix the forward model, apparatus, latent alternatives and metric before fitting. For a bounded real target at one retained record, half its range is the least possible worst absolute error if all real estimates are allowed. A colliding pair only supplies a lower bound unless the full support is known.
+
+Test two controls from the archive.
+
+1. For the four-body fixture S = 306, F = W² belongs to {0,576}. A midpoint predictor incurs 288 and predicts an impossible configuration. A predictor restricted to the support incurs 576 in the worst case. The signed third-line projection separates the alternatives.
+2. In radio/spectral.md the response at displacement d has form C_d + X_d cos δ + Y_d sin δ for a constant phase. At the centre Y vanishes. At +10 cm, phases ±π/2 give 2.495238 and 1.630443 ps. The two-point ambiguity alone imposes a 0.432397 ps lower bound. Frequency-dependent phase defeats the same pair of measurements.
+
+Compare singular values, noise amplification, wrong-family refusals and discrimination on a held-out position. No empirical instrument accuracy follows.
+
+**Evidence status.** Imported reference only. Reproduction in the source package does not confer native validation, independent peer review or release status. No accepted claim, version or runtime behaviour changes.
