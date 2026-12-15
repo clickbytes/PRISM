@@ -16,3 +16,7 @@ Rank proposed measurements using conditional covariance given existing data, pro
 
 ## Compression
 Compare full models versus reduced physical mechanisms with all charges, discrete choices, priors, hyperparameters and search costs accounted for. A low-rank approximation or sufficient statistic is not a physical explanation. Require a symmetry/dynamics or explicit effective-law derivation and a withheld observable. Use likelihood ratios only with valid calibration; compare predictive scores and complexity with common data. Control multiple testing by replaying the entire selection pipeline on null simulations. No p-value if calibration is unaffordable.
+
+### Related external research intake (2026-12-15)
+
+[Middle Ground / Pressure research note](../research/pressure-identifiability/README.md): exploratory external evidence, constraints, negative results and proposed follow-up; no new native claim or completed gate.
