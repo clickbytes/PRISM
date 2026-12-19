@@ -37,3 +37,9 @@ A [synthetic QCD fixture preflight](research/R00/fixture-preflight/RESULT.md) pa
 ## R00 source-anchored scenario — campaign 002
 
 [194481-point scenario and exact determinant](research/R00/sigma-envelope/RESULT.md) passed; lattice sigma-term inputs are sourced, other coefficients and boxes remain fixtures/scenarios. No empirical covariance or higher-order response validation. R00/R01 remain open, 0/12.
+
+## External MIDDLEGROUND intake — 2026-12-19
+
+[Clock/volume and graph identifiability intake](research/middleground-2026-12-19/README.md) records a proposed known-outcome synthetic test with explicit observation equivalences and calibration requirements. Existing research roadmap completion and empirical QCD gates are unchanged.
+
+[MG-REL-02 observation and calibration follow-up](research/middleground-2026-12-19/mg-rel-02-session-01.md) pins the new known-outcome evidence to the source checkpoint; native fixture validation remains pending.
