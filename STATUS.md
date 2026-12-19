@@ -43,3 +43,5 @@ A [synthetic QCD fixture preflight](research/R00/fixture-preflight/RESULT.md) pa
 [Clock/volume and graph identifiability intake](research/middleground-2026-12-19/README.md) records a proposed known-outcome synthetic test with explicit observation equivalences and calibration requirements. Existing research roadmap completion and empirical QCD gates are unchanged.
 
 [MG-REL-02 observation and calibration follow-up](research/middleground-2026-12-19/mg-rel-02-session-01.md) pins the new known-outcome evidence to the source checkpoint; native fixture validation remains pending.
+
+[Permanent findings register](FINDINGS.md) indexes the source intake and native records.
