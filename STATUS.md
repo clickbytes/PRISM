@@ -45,3 +45,8 @@ A [synthetic QCD fixture preflight](research/R00/fixture-preflight/RESULT.md) pa
 [MG-REL-02 observation and calibration follow-up](research/middleground-2026-12-19/mg-rel-02-session-01.md) pins the new known-outcome evidence to the source checkpoint; native fixture validation remains pending.
 
 [Permanent findings register](FINDINGS.md) indexes the source intake and native records.
+
+
+## NEXT-96 source intake — 2026-12-20
+
+[PRISM-NEXT96-2026-12-20](research/middleground-2026-12-19/next96-identifiability.md) records the scoped source results and proposed discriminating test. Native claim status and gate accounting remain as previously recorded.
